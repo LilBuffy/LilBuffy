@@ -45,6 +45,7 @@ I believe the best way to learn development is to actually build things.
 - File and image management systems
 - Search, filtering, analytics, and reporting
 - Responsive web interfaces
+- And more duuhhhhhhh...
 
 ---
 
@@ -155,11 +156,5 @@ A little experimental project I made because I could. No particular reason. Just
 **ВКонтакте:** [vk.ru/zacuia](https://vk.ru/zacuia)
 
 ---
-
-```text
-LEARN → BUILD → BREAK → DEBUG → IMPROVE → REPEAT
-```
-
-### Learning shit, breaking shit, and getting better at web development.
 
 You reached the bottom. If you're reading this, I'm so proud of you.
