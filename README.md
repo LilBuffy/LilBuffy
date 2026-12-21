@@ -57,7 +57,7 @@ I believe the best way to learn development is to actually build things.
 
 My main project and biggest build so far. A full stack web platform featuring a custom CMS, project management, GitHub API integration, visitor analytics, contact inbox, file management, search and filtering, and a responsive interface.
 
-<img src="./assets/zacuia.png" width="80%" alt="DaDevDomain preview" />
+<img src="./assets/zacuia.png" width="90%" alt="DaDevDomain preview" />
 
 **Stack:** PHP · MySQL · JavaScript · HTML · CSS
 
@@ -71,7 +71,7 @@ My main project and biggest build so far. A full stack web platform featuring a 
 
 An anonymous PHP messaging system where people can say shit they would never say out loud.
 
-<img src="./assets/unsaid.png" width="80%" alt="Unsaid preview" />
+<img src="./assets/unsaid.png" width="90%" alt="Unsaid preview" />
 
 **Stack:** PHP · MySQL · JavaScript · HTML · CSS
 
@@ -83,7 +83,7 @@ An anonymous PHP messaging system where people can say shit they would never say
 
 A little experimental project I made because I could. No particular reason. Just why the fuck not?
 
-<img src="./assets/amw.png" width="80%" alt="AMW preview" />
+<img src="./assets/amw.png" width="90%" alt="AMW preview" />
 
 **Stack:** PHP · MySQL · JavaScript · HTML · CSS
 
