@@ -2,7 +2,7 @@
 
 **Junior Web Developer · BSIT Student**
 
-Building practical web applications with **PHP, Laravel, MySQL, JavaScript, and Tailwind CSS.**
+Building practical web applications with **PHP, Laravel, MySQL, JavaScript, Tailwind CSS, etc.**
 
 Currently focused on growing as a **Laravel Developer**.
 
