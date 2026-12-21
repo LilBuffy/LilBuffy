@@ -1,14 +1,16 @@
 # PHP & Laravel Developer
 
-\<p align="center">   \<samp>BUILDING THINGS FOR THE WEB AND BEYOND.\</samp>   \<br>\<br>   \<img src="[https://img.shields.io/badge/PHILIPPINES-555555?style=flat-square](https://img.shields.io/badge/PHILIPPINES-555555?style=flat-square)">   \<img src="[https://img.shields.io/badge/BSIT_STUDENT-555555?style=flat-square](https://img.shields.io/badge/BSIT_STUDENT-555555?style=flat-square)">   \<img src="[https://img.shields.io/badge/OPEN_TO_LEARNING-555555?style=flat-square](https://img.shields.io/badge/OPEN_TO_LEARNING-555555?style=flat-square)"> \</p>
+**BUILDING THINGS FOR THE WEB AND BEYOND.**
+
+![Philippines](https://img.shields.io/badge/PHILIPPINES-555555?style=flat-square) ![BSIT Student](https://img.shields.io/badge/BSIT_STUDENT-555555?style=flat-square) ![Open to Learning](https://img.shields.io/badge/OPEN_TO_LEARNING-555555?style=flat-square)
 
 ---
 
-### `01` / ABOUT
+## 01 / ABOUT
 
 Junior Web Developer focused on **PHP, Laravel, and backend development**.
 
-I build web applications, database-driven systems, APIs, and custom platforms.
+I build web applications, database driven systems, APIs, and custom platforms.
 
 Currently exploring modern frontend development and Roblox scripting.
 
@@ -16,101 +18,90 @@ Currently exploring modern frontend development and Roblox scripting.
 
 ---
 
-### `02` / FEATURED PROJECTS
+## 02 / FEATURED PROJECTS
 
-**DaDevDomain**
+### DaDevDomain
+
 Personal developer platform featuring a custom CMS, project management, analytics, and GitHub integration.
 
-\<img src="./assets/zacuia.png" width="90%">
+![DaDevDomain Preview](./assets/zacuia.png)
 
 `PHP` `MySQL` `JavaScript` `HTML` `CSS`
 
 [Live Website](https://zacuia.gt.tc)
 
----
+### Unsaid
 
-**Unsaid**
-Anonymous messaging platform for sharing things left unsaid.
+An anonymous messaging platform where users can receive messages without revealing their identity.
 
-\<img src="./assets/unsaid.png" width="90%">
+![Unsaid Preview](./assets/unsaid.png)
 
 `PHP` `MySQL` `JavaScript` `HTML` `CSS`
 
 [Live Website](https://unsaid.gt.tc)
 
----
+### AMW
 
-**AMW**
-A random project. Built because why not?
+A personal experimental project built for fun.
 
-\<img src="./assets/amw\.png" width="90%">
+![AMW Preview](./assets/amw.png)
 
 `PHP` `MySQL` `JavaScript` `HTML` `CSS`
 
 [Live Website](https://notzacuia.likesyou.org)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/LilBuffy?tab=repositories](https://github.com/LilBuffy?tab=repositories)">
-&#x20;   \<strong>EXPLORE MORE PROJECTS →\</strong>
-&#x20; \</a>
-\</p>
+**[SEE MORE PROJECTS](https://github.com/LilBuffy?tab=repositories)**
 
 ---
 
-### `03` / TECH STACK
+## 03 / TECH STACK
 
 **Languages**
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
+**Frameworks and Frontend**
 
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-\
+**Database and Tools**
 
-
-**Frameworks & Frontend**
-
-
-\
-
-
-**Database & Tools**
-
-
-
-\
-
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white)
 
 ---
 
-### `04` / CURRENTLY EXPLORING
+## 04 / CURRENTLY EXPLORING
 
 - Laravel architecture and best practices
 - Database design and optimization
 - REST API development
 - Web application security
-- React.js
+- React and modern frontend development
 - Roblox scripting with Luau
 
 ---
 
-### `05` / GITHUB ACTIVITY
+## 05 / GITHUB ACTIVITY
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=LilBuffy&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=LilBuffy\&show_icons=true\&hide_border=true\&theme=transparent)" width="90%">
-&#x20; \<br>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LilBuffy&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=LilBuffy\&layout=compact\&hide_border=true\&theme=transparent)" width="90%">
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LilBuffy&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=LilBuffy&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
-### `06` / FIND ME
+## 06 / FIND ME
 
-\<p align="center">
-&#x20; \<a href="[https://zacuia.gt.tc](https://zacuia.gt.tc)">PORTFOLIO\</a> ·
-&#x20; \<a href="[https://github.com/LilBuffy](https://github.com/LilBuffy)">GITHUB\</a> ·
-&#x20; \<a href="[https://vk.ru/zacuia](https://vk.ru/zacuia)">ВКОНТАКТЕ\</a>
-\</p>
+[Portfolio](https://zacuia.gt.tc) · [GitHub](https://github.com/LilBuffy) · [VK](https://vk.ru/zacuia)
 
-\<p align="center">
-&#x20; \<samp>LEARN / BUILD / BREAK / DEBUG / IMPROVE / REPEAT\</samp>
-\</p>
+---
+
+`LEARN → BUILD → BREAK → DEBUG → IMPROVE → REPEAT`
